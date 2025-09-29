@@ -25,7 +25,7 @@
         "spatie/schema-org": "^3.14",
         "unclecheese/display-logic": "^3.0",
         "tractorcow/silverstripe-robots": "^4",
-        "silvershop/silverstripe-hasonefield": "dev-main",
+        "silvershop/silverstripe-hasonefield": "^4",
         "kinglozzer/multiselectfield": "^2.0",
         "silverstripe/redirectedurls": "3.0.0-beta1",
         "jonom/silverstripe-someconfig": "^1.0",
